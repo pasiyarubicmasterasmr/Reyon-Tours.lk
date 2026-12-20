@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Explore World – Premium travel & tourism. Discover extraordinary destinations, handpicked tour packages, luxury escapes and unforgettable adventures around the world." />
+  <meta name="keywords" content="travel, tourism, tour packages, luxury travel, destinations, Explore World" />
+  <title>Explore World — Premium Travel &amp; Tourism</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+<base target="_blank">
+</head>
+<body>
+
+  <!-- ============ PRELOADER ============ -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <svg class="preloader-globe" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true">
+        <circle cx="32" cy="32" r="28" fill="none" stroke="#2A9D8F" stroke-width="3"/>
+        <ellipse cx="32" cy="32" rx="14" ry="28" fill="none" stroke="#168AAD" stroke-width="3"/>
+        <path d="M4 32h56M10 16h44M10 48h44" stroke="#F4A261" stroke-width="2" fill="none"/>
+      </svg>
+      <p class="preloader-text">EXPLORE <span>WORLD</span></p>
+    </div>
+  </div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="Explore World home">
+        <svg class="logo-icon" viewBox="0 0 48 48" width="38" height="38" aria-hidden="true">
+          <circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="3"/>
+          <path d="M4 24h40M10 12h28M10 36h28" stroke="currentColor" stroke-width="2" fill="none"/>
+          <path d="M24 4c-7 6-7 34 0 40M24 4c7 6 7 34 0 40" stroke="currentColor" stroke-width="2" fill="none"/>
+          <circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="3"/>
+        </svg>
+        <span class="logo-text">EXPLORE<em>WORLD</em></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#destinations" class="nav-link">Destinations</a></li>
+          <li><a href="#experiences" class="nav-link">Experiences</a></li>
+          <li><a href="#packages" class="nav-link">Packages</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#blog" class="nav-link">Blog</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="icon-btn" id="searchBtn" aria-label="Search">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        </button>
+        <a href="#contact" class="login-link">Login</a>
+        <a href="#contact" class="btn btn-primary btn-sm header-cta">Plan My Trip</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div class="drawer-overlay" id="drawerOverlay"></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
+    <button class="drawer-close" id="drawerClose" aria-label="Close menu">&times;</button>
+    <ul class="drawer-list">
+      <li><a href="#home" class="drawer-link">Home</a></li>
+      <li><a href="#destinations" class="drawer-link">Destinations</a></li>
+      <li><a href="#experiences" class="drawer-link">Experiences</a></li>
+      <li><a href="#packages" class="drawer-link">Packages</a></li>
+      <li><a href="#about" class="drawer-link">About Us</a></li>
+      <li><a href="#blog" class="drawer-link">Blog</a></li>
+      <li><a href="#contact" class="drawer-link">Contact</a></li>
+    </ul>
+    <a href="#contact" class="btn btn-primary drawer-cta">Plan My Trip</a>
+  </aside>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80" alt="Tropical island beach with turquoise water" />
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-float hero-float-1"></div>
+      <div class="hero-float hero-float-2"></div>
+
+      <div class="container hero-content">
+        <p class="hero-kicker reveal">Premium Travel &amp; Tourism</p>
+        <h1 class="hero-title reveal delay-1">THE WORLD IS<br/><span class="accent-italic">waiting</span> FOR YOU.</h1>
+        <p class="hero-sub reveal delay-2">Discover extraordinary destinations, explore new cultures, and experience unforgettable adventures around the world.</p>
+        <div class="hero-btns reveal delay-3">
+          <a href="#destinations" class="btn btn-primary btn-lg">Explore Destinations</a>
+          <a href="#contact" class="btn btn-outline btn-lg">Start Your Journey</a>
+        </div>
+
+        <!-- Search panel -->
+        <form class="search-panel glass reveal delay-4" id="searchForm" novalidate>
+          <div class="search-field">
+            <label for="searchDest">Destination</label>
+            <select id="searchDest" required>
+              <option value="" disabled selected>Where to?</option>
+              <option>Sri Lanka</option><option>Maldives</option><option>Bali</option>
+              <option>Switzerland</option><option>Japan</option><option>Italy</option>
+              <option>Dubai</option><option>Thailand</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label for="departDate">Departure</label>
+            <input type="date" id="departDate" required />
+          </div>
+          <div class="search-field">
+            <label for="returnDate">Return</label>
+            <input type="date" id="returnDate" required />
+          </div>
+          <div class="search-field">
+            <label for="travelers">Travelers</label>
+            <select id="travelers">
+              <option>1 Traveler</option><option selected>2 Travelers</option>
+              <option>3 Travelers</option><option>4 Travelers</option><option>5+ Travelers</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary search-btn">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+            Search
+          </button>
+        </form>
+      </div>
+
+      <a href="#intro" class="scroll-indicator" aria-label="Scroll down">
+        <span class="mouse"><span class="wheel"></span></span>
+        <span class="scroll-text">Scroll Down</span>
+      </a>
+    </section>
+
+    <!-- ============ INTRO ============ -->
+    <section class="section intro" id="intro">
+      <div class="container intro-grid">
+        <div class="intro-media reveal-left">
+          <img class="intro-main-img" src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=900&q=80" alt="Overwater bungalows in a tropical lagoon" />
+          <div class="intro-float-card glass">
+            <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=300&q=80" alt="Canoe on a mountain lake" />
+            <div>
+              <strong>500+ Tours</strong>
+              <span>Handpicked for you</span>
+            </div>
+          </div>
+          <div class="intro-stat-badge">
+            <strong>98%</strong><span>Happy travelers</span>
+          </div>
+        </div>
+        <div class="intro-text reveal-right">
+          <p class="kicker">Who We Are</p>
+          <h2 class="section-title">Travel Beyond <span class="accent">Boundaries.</span></h2>
+          <p class="section-desc">Every journey tells a story. Discover incredible places, meet inspiring people, and create memories that stay with you forever.</p>
+          <p class="section-desc">At Explore World, we craft journeys that go far beyond sightseeing — from hidden beaches in the Maldives to sunrise treks in the Swiss Alps, every itinerary is designed by travel experts who have been there themselves.</p>
+          <ul class="intro-list">
+            <li><span class="tick"></span> Award-winning travel designers since 2014</li>
+            <li><span class="tick"></span> Fully customizable private &amp; group tours</li>
+            <li><span class="tick"></span> Transparent pricing with best-rate guarantee</li>
+          </ul>
+          <a href="#about" class="btn btn-primary">Discover More</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DESTINATIONS ============ -->
+    <section class="section destinations" id="destinations">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="kicker">Top Destinations</p>
+          <h2 class="section-title">Explore the Most Beautiful Places on <span class="accent">Earth.</span></h2>
+          <p class="section-desc narrow">From turquoise lagoons to snow-capped peaks — these are the destinations our travelers love the most.</p>
+        </div>
+
+        <div class="dest-grid">
+          <article class="dest-card reveal">
+            <div class="dest-img"><img loading="lazy" src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80" alt="Sri Lanka tropical resort" /></div>
+            <div class="dest-body">
+              <div class="dest-head"><h3>Sri Lanka</h3><span class="dest-country">Asia</span></div>
+              <p>Tea hills, ancient temples, wildlife safaris and golden beaches on one incredible island.</p>
+              <div class="dest-meta"><span>42 Tours</span><span>From <strong>$899</strong></span></div>
+              <a href="#packages" class="dest-btn">Explore Destination →</a>
+            </div>
+          </article>
+          <article class="dest-card reveal delay-1">
+            <div class="dest-img"><img loading="lazy" src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=800&q=80" alt="Maldives overwater villas" /></div>
+            <div class="dest-body">
+              <div class="dest-head"><h3>Maldives</h3><span class="dest-country">Indian Ocean</span></div>
+              <p>Overwater villas, coral reefs and the clearest water on the planet.</p>
+              <div class="dest-meta"><span>28 Tours</span><span>From <strong>$1,499</strong></span></div>
+              <a href="#packages" class="dest-btn">Explore Destination →</a>
+            </div>
+          </article>
+          <article class="dest-card reveal delay-2">
+            <div class="dest-img"><img loading="lazy" src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80" alt="Bali temple gate" /></div>
+            <div class="dest-body">
+              <div class="dest-head"><h3>Bali</h3><span class="dest-country">Indonesia</span></div>
+              <p>Spiritual temples, emerald rice terraces and world-famous surf breaks.</p>
+              <div class="dest-meta"><span>35 Tours</span><span>From <strong>$1,099</strong></span></div>
+              <a href="#packages" class="dest-btn">Explore Destination →</a>
+            </div>
+          </article>
+          <article class="dest-card reveal">
+            <div class="dest-img"><img loading="lazy" src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=80" alt="Swiss Alps mountain landscape" /></div>
+            <div class="dest-body">
+              <div class="dest-head"><h3>Switzerland</h3><span class="dest-country">Europe</span></div>
+              <p>Alpine villages, scenic rail journeys and pristine lakes beneath the Matterhorn.</p>
+              <div class="dest-meta"><span>24 Tours</span><span>From <strong>$1,899</strong></span></div>
+              <a href="#packages" class="dest-btn">Explore Destination →</a>
+            </div>
+          </article>
+          <article class="dest-card reveal delay-1">
+            <div class="dest-img"><img loading="lazy" src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80" alt="Kyoto torii gates in Japan" /></div>
+            <div class="dest-body">
+              <div class="dest-head"><h3>Japan</h3><span class="dest-country">Asia</span></div>
+              <p>Cherry blossoms, ancient shrines, bullet trains and neon-lit Tokyo nights.</p>
+              <div class="dest-meta"><span>31 Tours</span><span>From <strong>$2,199</strong></span></div>
+              <a href="#packages" class="dest-btn">Explore Destination →</a>
+            </div>
+          </article>
+          <article class="dest-card reveal delay-2">
+            <div class="dest-img"><img loading="lazy" src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=800&q=80" alt="Positano, Italy colorful coastline" /></div>
+            <div class="dest-body">
+              <div class="dest-head"><h3>Italy</h3><span class="dest-country">Europe</span></div>
+              <p>Amalfi sunsets, Renaissance art, Roman ruins and the world's finest cuisine.</p>
+              <div class="dest-meta"><span>38 Tours</span><span>From <strong>$1,599</strong></span></div>
+              <a href="#packages" class="dest-btn">Explore Destination →</a>
+            </div>
+          </article>
+          <article class="dest-card reveal">
+            <div class="dest-img"><img loading="lazy" src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80" alt="Dubai skyline at dusk" /></div>
+            <div class="dest-body">
+              <div class="dest-head"><h3>Dubai</h3><span class="dest-country">UAE</span></div>
+              <p>Ultra-modern skylines, desert safaris and world-record luxury shopping.</p>
+              <div class="dest-meta"><span>26 Tours</span><span>From <strong>$1,299</strong></span></div>
+              <a href="#packages" class="dest-btn">Explore Destination →</a>
+            </div>
+          </article>
+          <article class="dest-card reveal delay-1">
+            <div class="dest-img"><img loading="lazy" src="https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=800&q=80" alt="Thailand longtail boats" /></div>
+            <div class="dest-body">
+              <div class="dest-head"><h3>Thailand</h3><span class="dest-country">Asia</span></div>
+              <p>Tropical islands, ornate temples and legendary street food culture.</p>
+              <div class="dest-meta"><span>44 Tours</span><span>From <strong>$999</strong></span></div>
+              <a href="#packages" class="dest-btn">Explore Destination →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCES ============ -->
+    <section class="section experiences" id="experiences">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="kicker">Travel Experiences</p>
+          <h2 class="section-title">Find the Journey That <span class="accent">Moves You.</span></h2>
+        </div>
+        <div class="exp-grid">
+          <article class="exp-card tall reveal">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=800&q=80" alt="Beach holiday resort" />
+            <div class="exp-overlay">
+              <h3>Beach Holidays</h3>
+              <p>Soft sands, warm breezes and endless horizons.</p>
+              <a href="#packages" class="exp-btn">Explore →</a>
+            </div>
+          </article>
+          <article class="exp-card reveal delay-1">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=800&q=80" alt="Mountain adventure trekking" />
+            <div class="exp-overlay">
+              <h3>Mountain Adventures</h3>
+              <p>Conquer peaks and breathe the thin, cold air.</p>
+              <a href="#packages" class="exp-btn">Explore →</a>
+            </div>
+          </article>
+          <article class="exp-card reveal delay-2">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=800&q=80" alt="Wildlife safari elephants" />
+            <div class="exp-overlay">
+              <h3>Wildlife Safaris</h3>
+              <p>Witness nature's greatest shows up close.</p>
+              <a href="#packages" class="exp-btn">Explore →</a>
+            </div>
+          </article>
+          <article class="exp-card reveal">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?auto=format&fit=crop&w=800&q=80" alt="Cultural tour in Japan" />
+            <div class="exp-overlay">
+              <h3>Cultural Tours</h3>
+              <p>Walk through centuries of history and tradition.</p>
+              <a href="#packages" class="exp-btn">Explore →</a>
+            </div>
+          </article>
+          <article class="exp-card tall reveal delay-1">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=800&q=80" alt="Luxury resort escape" />
+            <div class="exp-overlay">
+              <h3>Luxury Escapes</h3>
+              <p>Five-star indulgence in the world's finest resorts.</p>
+              <a href="#packages" class="exp-btn">Explore →</a>
+            </div>
+          </article>
+          <article class="exp-card wide reveal delay-2">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80" alt="Romantic getaway couple" />
+            <div class="exp-overlay">
+              <h3>Romantic Getaways</h3>
+              <p>Sunsets, seclusion and moments to remember forever.</p>
+              <a href="#packages" class="exp-btn">Explore →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PACKAGES ============ -->
+    <section class="section packages" id="packages">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="kicker">Featured Packages</p>
+          <h2 class="section-title">Handpicked Journeys for Every <span class="accent">Explorer.</span></h2>
+        </div>
+
+        <div class="pkg-controls reveal">
+          <div class="pkg-filters" id="pkgFilters">
+            <button class="filter-btn active" data-filter="all">All Packages</button>
+            <button class="filter-btn" data-filter="adventure">Adventure</button>
+            <button class="filter-btn" data-filter="beach">Beach</button>
+            <button class="filter-btn" data-filter="luxury">Luxury</button>
+            <button class="filter-btn" data-filter="family">Family</button>
+            <button class="filter-btn" data-filter="honeymoon">Honeymoon</button>
+          </div>
+          <div class="pkg-sort">
+            <label for="pkgSort">Sort by:</label>
+            <select id="pkgSort">
+              <option value="default">Recommended</option>
+              <option value="price-asc">Lowest Price</option>
+              <option value="price-desc">Highest Price</option>
+              <option value="rating">Highest Rating</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="pkg-grid" id="pkgGrid">
+          <article class="pkg-card reveal" data-category="beach family" data-price="1299" data-rating="4.9">
+            <div class="pkg-img">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=800&q=80" alt="Magical Sri Lanka tour" />
+              <span class="pkg-badge">-15%</span>
+              <span class="pkg-duration">7 Days</span>
+            </div>
+            <div class="pkg-body">
+              <div class="pkg-rating">★★★★★ <span>4.9 (312 reviews)</span></div>
+              <h3>Magical Sri Lanka</h3>
+              <p class="pkg-dest">Colombo · Kandy · Ella · Galle</p>
+              <div class="pkg-meta"><span>4★ Hotels</span><span>Guide Included</span></div>
+              <div class="pkg-foot">
+                <div class="pkg-price"><span>From</span><strong>$1,299</strong><span>/person</span></div>
+                <div class="pkg-actions"><a href="#contact" class="btn btn-outline btn-sm">View Details</a><a href="#contact" class="btn btn-primary btn-sm">Book Now</a></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="pkg-card reveal delay-1" data-category="luxury beach honeymoon" data-price="2499" data-rating="5.0">
+            <div class="pkg-img">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=800&q=80" alt="Maldives luxury escape" />
+              <span class="pkg-badge">-20%</span>
+              <span class="pkg-duration">5 Days</span>
+            </div>
+            <div class="pkg-body">
+              <div class="pkg-rating">★★★★★ <span>5.0 (486 reviews)</span></div>
+              <h3>Maldives Luxury Escape</h3>
+              <p class="pkg-dest">Malé · Baa Atoll</p>
+              <div class="pkg-meta"><span>5★ Overwater Villa</span><span>All Inclusive</span></div>
+              <div class="pkg-foot">
+                <div class="pkg-price"><span>From</span><strong>$2,499</strong><span>/person</span></div>
+                <div class="pkg-actions"><a href="#contact" class="btn btn-outline btn-sm">View Details</a><a href="#contact" class="btn btn-primary btn-sm">Book Now</a></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="pkg-card reveal delay-2" data-category="adventure" data-price="1199" data-rating="4.8">
+            <div class="pkg-img">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80" alt="Bali adventure" />
+              <span class="pkg-duration">6 Days</span>
+            </div>
+            <div class="pkg-body">
+              <div class="pkg-rating">★★★★★ <span>4.8 (254 reviews)</span></div>
+              <h3>Bali Adventure</h3>
+              <p class="pkg-dest">Ubud · Uluwatu · Mount Batur</p>
+              <div class="pkg-meta"><span>4★ Resorts</span><span>Surf &amp; Trek</span></div>
+              <div class="pkg-foot">
+                <div class="pkg-price"><span>From</span><strong>$1,199</strong><span>/person</span></div>
+                <div class="pkg-actions"><a href="#contact" class="btn btn-outline btn-sm">View Details</a><a href="#contact" class="btn btn-primary btn-sm">Book Now</a></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="pkg-card reveal" data-category="adventure family" data-price="2899" data-rating="4.9">
+            <div class="pkg-img">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=80" alt="Swiss Alps experience" />
+              <span class="pkg-badge">-10%</span>
+              <span class="pkg-duration">8 Days</span>
+            </div>
+            <div class="pkg-body">
+              <div class="pkg-rating">★★★★★ <span>4.9 (198 reviews)</span></div>
+              <h3>Swiss Alps Experience</h3>
+              <p class="pkg-dest">Zurich · Lucerne · Zermatt</p>
+              <div class="pkg-meta"><span>4★ Chalets</span><span>Glacier Express</span></div>
+              <div class="pkg-foot">
+                <div class="pkg-price"><span>From</span><strong>$2,899</strong><span>/person</span></div>
+                <div class="pkg-actions"><a href="#contact" class="btn btn-outline btn-sm">View Details</a><a href="#contact" class="btn btn-primary btn-sm">Book Now</a></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="pkg-card reveal delay-1" data-category="cultural family" data-price="3199" data-rating="4.9">
+            <div class="pkg-img">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=800&q=80" alt="Japanese cultural journey" />
+              <span class="pkg-duration">9 Days</span>
+            </div>
+            <div class="pkg-body">
+              <div class="pkg-rating">★★★★★ <span>4.9 (276 reviews)</span></div>
+              <h3>Japanese Cultural Journey</h3>
+              <p class="pkg-dest">Tokyo · Kyoto · Osaka · Nara</p>
+              <div class="pkg-meta"><span>4★ Ryokans</span><span>JR Rail Pass</span></div>
+              <div class="pkg-foot">
+                <div class="pkg-price"><span>From</span><strong>$3,199</strong><span>/person</span></div>
+                <div class="pkg-actions"><a href="#contact" class="btn btn-outline btn-sm">View Details</a><a href="#contact" class="btn btn-primary btn-sm">Book Now</a></div>
+              </div>
+            </div>
+          </article>
+
+          <article class="pkg-card reveal delay-2" data-category="luxury honeymoon" data-price="1799" data-rating="4.8">
+            <div class="pkg-img">
+              <img loading="lazy" src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80" alt="Dubai luxury holiday" />
+              <span class="pkg-badge">-12%</span>
+              <span class="pkg-duration">5 Days</span>
+            </div>
+            <div class="pkg-body">
+              <div class="pkg-rating">★★★★★ <span>4.8 (341 reviews)</span></div>
+              <h3>Dubai Luxury Holiday</h3>
+              <p class="pkg-dest">Downtown · Palm Jumeirah</p>
+              <div class="pkg-meta"><span>5★ Hotels</span><span>Desert Safari</span></div>
+              <div class="pkg-foot">
+                <div class="pkg-price"><span>From</span><strong>$1,799</strong><span>/person</span></div>
+                <div class="pkg-actions"><a href="#contact" class="btn btn-outline btn-sm">View Details</a><a href="#contact" class="btn btn-primary btn-sm">Book Now</a></div>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="pkg-empty" id="pkgEmpty" hidden>No packages found in this category.</p>
+      </div>
+    </section>
+
+    <!-- ============ WHY CHOOSE US ============ -->
+    <section class="section why-us">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="kicker">Why Explore World</p>
+          <h2 class="section-title">Your Journey, Our <span class="accent">Passion.</span></h2>
+        </div>
+        <div class="why-grid">
+          <div class="why-card reveal">
+            <div class="why-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+            <h3>Personalized Travel Planning</h3>
+            <p>Every itinerary is tailored to your dreams, pace and budget by dedicated travel designers.</p>
+          </div>
+          <div class="why-card reveal delay-1">
+            <div class="why-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+            <h3>Expert Local Guides</h3>
+            <p>Handpicked local experts bring each destination to life with insider knowledge.</p>
+          </div>
+          <div class="why-card reveal delay-2">
+            <div class="why-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
+            <h3>Best Price Guarantee</h3>
+            <p>Find the same package cheaper elsewhere and we'll match it — plus give you extra credit.</p>
+          </div>
+          <div class="why-card reveal">
+            <div class="why-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.08 4.18 2 2 0 0 1 4.06 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+            <h3>24/7 Customer Assistance</h3>
+            <p>Real humans, around the clock — wherever you are in the world, we're one call away.</p>
+          </div>
+          <div class="why-card reveal delay-1">
+            <div class="why-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6"/><path d="M3 18h18v2H3z"/><path d="M7 10V7a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v3"/></svg></div>
+            <h3>Comfortable Accommodation</h3>
+            <p>Carefully vetted hotels, resorts and lodges chosen for comfort, character and location.</p>
+          </div>
+          <div class="why-card reveal delay-2">
+            <div class="why-icon"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <h3>Safe &amp; Secure Travel</h3>
+            <p>Full financial protection, travel insurance partners and rigorous on-trip safety standards.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-text reveal-left">
+          <p class="kicker">About Our Company</p>
+          <h2 class="section-title">Making Every Journey <span class="accent">Extraordinary.</span></h2>
+          <p class="section-desc">Founded in 2014 by a team of explorers, guides and storytellers, Explore World has grown from a small boutique agency into a globally trusted travel brand — without ever losing our personal touch.</p>
+
+          <div class="about-tabs" id="aboutTabs">
+            <div class="tab-btns">
+              <button class="tab-btn active" data-tab="story">Our Story</button>
+              <button class="tab-btn" data-tab="mission">Our Mission</button>
+              <button class="tab-btn" data-tab="vision">Our Vision</button>
+            </div>
+            <div class="tab-panel active" data-panel="story">
+              <p>It began with a backpack, a camera and an obsession with the unknown. Twelve years later, we've guided over 15,000 travelers across 75+ destinations — each journey still planned with the same curiosity and care as our very first.</p>
+            </div>
+            <div class="tab-panel" data-panel="mission">
+              <p>To make world-class travel effortless and personal: crafting journeys that connect people, cultures and places in ways that change how you see the world — and yourself.</p>
+            </div>
+            <div class="tab-panel" data-panel="vision">
+              <p>A world where travel is a force for good: sustainable, respectful and enriching for travelers, local communities and the planet we all share.</p>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary">Learn More</a>
+        </div>
+        <div class="about-media reveal-right">
+          <img class="about-main" src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=900&q=80" alt="Road trip through scenic landscape" />
+          <img class="about-float" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=500&q=80" alt="Mountain road adventure" />
+        </div>
+      </div>
+
+      <div class="container stats-row reveal">
+        <div class="stat"><strong class="counter" data-target="15000">0</strong><span>Happy Travelers</span></div>
+        <div class="stat"><strong class="counter" data-target="75">0</strong><span>Destinations</span></div>
+        <div class="stat"><strong class="counter" data-target="850">0</strong><span>Successful Tours</span></div>
+        <div class="stat"><strong class="counter" data-target="12">0</strong><span>Years of Experience</span></div>
+      </div>
+    </section>
+
+    <!-- ============ SPECIAL OFFER ============ -->
+    <section class="offer" id="offer">
+      <div class="offer-bg">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=1920&q=80" alt="Tropical island aerial view" />
+      </div>
+      <div class="offer-overlay"></div>
+      <div class="container offer-content reveal">
+        <p class="kicker light">Limited-Time Offer</p>
+        <h2 class="offer-title">Adventure More. <span>Spend Less.</span></h2>
+        <p class="offer-sub">Save up to 30% on selected tours across Asia and Europe — offer ends when the timer hits zero.</p>
+        <div class="countdown" id="countdown" aria-label="Offer countdown">
+          <div class="cd-box"><strong id="cdDays">00</strong><span>Days</span></div>
+          <div class="cd-sep">:</div>
+          <div class="cd-box"><strong id="cdHours">00</strong><span>Hours</span></div>
+          <div class="cd-sep">:</div>
+          <div class="cd-box"><strong id="cdMins">00</strong><span>Mins</span></div>
+          <div class="cd-sep">:</div>
+          <div class="cd-box"><strong id="cdSecs">00</strong><span>Secs</span></div>
+        </div>
+        <a href="#packages" class="btn btn-primary btn-lg">Explore Special Offers</a>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="section gallery" id="gallery">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="kicker">Photo Gallery</p>
+          <h2 class="section-title">Moments From Around the <span class="accent">World.</span></h2>
+        </div>
+        <div class="masonry" id="masonry">
+          <div class="m-item m-tall reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=80" alt="Beach" /><span class="m-cap">Maldives</span></div>
+          <div class="m-item reveal delay-1"><img loading="lazy" src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=700&q=80" alt="Canoe on lake" /><span class="m-cap">Banff, Canada</span></div>
+          <div class="m-item reveal delay-2"><img loading="lazy" src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=700&q=80" alt="Elephant safari" /><span class="m-cap">Serengeti Safari</span></div>
+          <div class="m-item m-tall reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=700&q=80" alt="Tropical island" /><span class="m-cap">Baa Atoll</span></div>
+          <div class="m-item reveal delay-1"><img loading="lazy" src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=700&q=80" alt="Mountain landscape" /><span class="m-cap">Swiss Alps</span></div>
+          <div class="m-item m-tall reveal delay-2"><img loading="lazy" src="https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=700&q=80" alt="Venice canals" /><span class="m-cap">Venice, Italy</span></div>
+          <div class="m-item reveal"><img loading="lazy" src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff?auto=format&fit=crop&w=700&q=80" alt="Mountain trekking" /><span class="m-cap">Himalaya Trek</span></div>
+          <div class="m-item reveal delay-1"><img loading="lazy" src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=700&q=80" alt="Mountain lake" /><span class="m-cap">Patagonia</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="kicker">Testimonials</p>
+          <h2 class="section-title">Stories From Happy <span class="accent">Travelers.</span></h2>
+        </div>
+
+        <div class="ts-slider reveal" id="tsSlider">
+          <div class="ts-track" id="tsTrack">
+            <figure class="ts-slide">
+              <div class="ts-stars">★★★★★</div>
+              <blockquote>"The Maldives escape was beyond anything we imagined. The villa, the diving, the little surprise beach dinner — Explore World thought of everything. We rebooked before we even flew home."</blockquote>
+              <figcaption>
+                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah Mitchell" />
+                <div><strong>Sarah Mitchell</strong><span>United Kingdom · Maldives Luxury Escape</span></div>
+              </figcaption>
+            </figure>
+            <figure class="ts-slide">
+              <div class="ts-stars">★★★★★</div>
+              <blockquote>"Sri Lanka in 7 days and we never felt rushed. Our guide knew every hidden viewpoint and the best roadside kottu spot on the island. The kids still talk about the elephant safari daily."</blockquote>
+              <figcaption>
+                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="James Carter" />
+                <div><strong>James Carter</strong><span>Australia · Magical Sri Lanka</span></div>
+              </figcaption>
+            </figure>
+            <figure class="ts-slide">
+              <div class="ts-stars">★★★★★</div>
+              <blockquote>"I was nervous about a multi-city Japan trip, but their itinerary was flawless — bullet trains timed to the minute, ryokans with character, and a tea ceremony I'll never forget."</blockquote>
+              <figcaption>
+                <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Elena Rossi" />
+                <div><strong>Elena Rossi</strong><span>Italy · Japanese Cultural Journey</span></div>
+              </figcaption>
+            </figure>
+            <figure class="ts-slide">
+              <div class="ts-stars">★★★★★</div>
+              <blockquote>"Climbing Mount Batur at sunrise was the single best morning of my life. The team handled permits, gear and even the coffee at the top. Professional from start to finish."</blockquote>
+              <figcaption>
+                <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="David Kim" />
+                <div><strong>David Kim</strong><span>South Korea · Bali Adventure</span></div>
+              </figcaption>
+            </figure>
+          </div>
+          <div class="ts-nav">
+            <button class="ts-arrow" id="tsPrev" aria-label="Previous testimonial">‹</button>
+            <div class="ts-dots" id="tsDots"></div>
+            <button class="ts-arrow" id="tsNext" aria-label="Next testimonial">›</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BLOG ============ -->
+    <section class="section blog" id="blog">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="kicker">Travel Blog</p>
+          <h2 class="section-title">Stories, Tips &amp; Travel <span class="accent">Inspiration.</span></h2>
+        </div>
+        <div class="blog-grid">
+          <article class="blog-card reveal">
+            <div class="blog-img"><img loading="lazy" src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=700&q=80" alt="Sri Lanka" /><span class="blog-cat">Destination Guide</span></div>
+            <div class="blog-body">
+              <time>Dec 12, 2026</time>
+              <h3>Discover the Hidden Beauty of Sri Lanka</h3>
+              <p>Tea country trains, leopard safaris and untouched beaches — the pearl of the Indian Ocean, revealed.</p>
+              <a href="#" class="read-more">Read More →</a>
+            </div>
+          </article>
+          <article class="blog-card reveal delay-1">
+            <div class="blog-img"><img loading="lazy" src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=700&q=80" alt="Tropical islands" /><span class="blog-cat">Island Life</span></div>
+            <div class="blog-body">
+              <time>Dec 05, 2026</time>
+              <h3>The World's Most Beautiful Tropical Islands</h3>
+              <p>Seven islands that belong on your bucket list, from the Maldives to the far corners of the Pacific.</p>
+              <a href="#" class="read-more">Read More →</a>
+            </div>
+          </article>
+          <article class="blog-card reveal delay-2">
+            <div class="blog-img"><img loading="lazy" src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=700&q=80" alt="Airplane wing above clouds" /><span class="blog-cat">Travel Tips</span></div>
+            <div class="blog-body">
+              <time>Nov 28, 2026</time>
+              <h3>Essential Tips for International Travelers</h3>
+              <p>Visas, insurance, packing and jet lag — everything first-time international travelers need to know.</p>
+              <a href="#" class="read-more">Read More →</a>
+            </div>
+          </article>
+          <article class="blog-card reveal">
+            <div class="blog-img"><img loading="lazy" src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=80" alt="Honeymoon couple" /><span class="blog-cat">Honeymoon</span></div>
+            <div class="blog-body">
+              <time>Nov 20, 2026</time>
+              <h3>Best Destinations for Your Honeymoon</h3>
+              <p>From private island villas to alpine chalets — where to go when it absolutely has to be perfect.</p>
+              <a href="#" class="read-more">Read More →</a>
+            </div>
+          </article>
+          <article class="blog-card reveal delay-1">
+            <div class="blog-img"><img loading="lazy" src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=700&q=80" alt="Traveler with backpack" /><span class="blog-cat">Budget Travel</span></div>
+            <div class="blog-body">
+              <time>Nov 14, 2026</time>
+              <h3>How to Travel the World on a Budget</h3>
+              <p>Real strategies from our travel designers for seeing more of the world while spending less.</p>
+              <a href="#" class="read-more">Read More →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NEWSLETTER ============ -->
+    <section class="newsletter">
+      <div class="container newsletter-box reveal">
+        <div class="nl-text">
+          <h2>Your Next Adventure Starts in Your Inbox.</h2>
+          <p>Join 40,000+ travelers getting exclusive deals, destination guides and travel inspiration every week.</p>
+        </div>
+        <form class="nl-form" id="newsletterForm" novalidate>
+          <input type="email" id="nlEmail" placeholder="Enter your email address" aria-label="Email address" required />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+          <p class="nl-msg" id="nlMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-head center reveal">
+          <p class="kicker">Get In Touch</p>
+          <h2 class="section-title">Let's Plan Your Next <span class="accent">Adventure.</span></h2>
+        </div>
+
+        <div class="contact-grid">
+          <form class="contact-form reveal-left" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cfName">Full Name *</label>
+                <input type="text" id="cfName" placeholder="John Smith" required />
+                <small class="err-msg"></small>
+              </div>
+              <div class="form-group">
+                <label for="cfEmail">Email Address *</label>
+                <input type="email" id="cfEmail" placeholder="john@example.com" required />
+                <small class="err-msg"></small>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cfPhone">Phone Number *</label>
+                <input type="tel" id="cfPhone" placeholder="+1 555 123 4567" required />
+                <small class="err-msg"></small>
+              </div>
+              <div class="form-group">
+                <label for="cfDest">Destination *</label>
+                <select id="cfDest" required>
+                  <option value="" disabled selected>Select a destination</option>
+                  <option>Sri Lanka</option><option>Maldives</option><option>Bali</option>
+                  <option>Switzerland</option><option>Japan</option><option>Italy</option>
+                  <option>Dubai</option><option>Thailand</option><option>Other</option>
+                </select>
+                <small class="err-msg"></small>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cfDate">Travel Date *</label>
+                <input type="date" id="cfDate" required />
+                <small class="err-msg"></small>
+              </div>
+              <div class="form-group">
+                <label for="cfTravelers">Number of Travelers *</label>
+                <input type="number" id="cfTravelers" min="1" max="50" placeholder="2" required />
+                <small class="err-msg"></small>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="cfMsg">Message</label>
+              <textarea id="cfMsg" rows="4" placeholder="Tell us about your dream trip..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg btn-block" id="cfSubmit">Send Inquiry</button>
+          </form>
+
+          <aside class="contact-info reveal-right">
+            <div class="ci-block">
+              <h3>Contact Information</h3>
+              <p><strong>📍</strong> 128 Ocean Drive, Colombo 03, Sri Lanka</p>
+              <p><strong>📞</strong> +94 11 555 0123</p>
+              <p><strong>✉️</strong> hello@exploreworld.travel</p>
+            </div>
+            <div class="ci-block">
+              <h3>Business Hours</h3>
+              <p>Monday – Friday: 9:00 AM – 6:00 PM</p>
+              <p>Saturday: 10:00 AM – 4:00 PM</p>
+              <p>Emergency support: 24/7</p>
+            </div>
+            <div class="ci-block">
+              <h3>Follow Us</h3>
+              <div class="socials">
+                <a href="#" aria-label="Facebook">f</a>
+                <a href="#" aria-label="Instagram">◎</a>
+                <a href="#" aria-label="X">𝕏</a>
+                <a href="#" aria-label="YouTube">▶</a>
+                <a href="#" aria-label="LinkedIn">in</a>
+              </div>
+            </div>
+            <div class="map-placeholder">
+              <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-5.1-7-11a7 7 0 1 1 14 0c0 5.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+              <span>Map — Colombo, Sri Lanka</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col footer-brand">
+        <a href="#home" class="logo light">
+          <svg class="logo-icon" viewBox="0 0 48 48" width="34" height="34" aria-hidden="true">
+            <circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="3"/>
+            <path d="M4 24h40M10 12h28M10 36h28" stroke="currentColor" stroke-width="2" fill="none"/>
+            <path d="M24 4c-7 6-7 34 0 40M24 4c7 6 7 34 0 40" stroke="currentColor" stroke-width="2" fill="none"/>
+          </svg>
+          <span class="logo-text">EXPLORE<em>WORLD</em></span>
+        </a>
+        <p>Crafting extraordinary journeys since 2014. Trusted by 15,000+ travelers across 75+ destinations worldwide.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="Instagram">◎</a>
+          <a href="#" aria-label="X">𝕏</a>
+          <a href="#" aria-label="YouTube">▶</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a><a href="#destinations">Destinations</a>
+        <a href="#experiences">Experiences</a><a href="#packages">Packages</a>
+        <a href="#about">About Us</a><a href="#blog">Blog</a>
+      </div>
+      <div class="footer-col">
+        <h4>Popular Destinations</h4>
+        <a href="#destinations">Sri Lanka</a><a href="#destinations">Maldives</a>
+        <a href="#destinations">Bali</a><a href="#destinations">Switzerland</a>
+        <a href="#destinations">Japan</a><a href="#destinations">Dubai</a>
+      </div>
+      <div class="footer-col">
+        <h4>Travel Services</h4>
+        <a href="#packages">Tour Packages</a><a href="#packages">Luxury Escapes</a>
+        <a href="#packages">Honeymoon Tours</a><a href="#contact">Custom Itineraries</a>
+        <a href="#contact">Travel Insurance</a><a href="#contact">Flight Booking</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>128 Ocean Drive, Colombo 03</p>
+        <p>+94 11 555 0123</p>
+        <p>hello@exploreworld.travel</p>
+        <a href="#newsletter">Subscribe to Newsletter →</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container fb-inner">
+        <p>© 2026 Explore World. All rights reserved.</p>
+        <div class="fb-links"><a href="#">Privacy Policy</a><a href="#">Terms and Conditions</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" id="lbClose" aria-label="Close">×</button>
+    <button class="lb-arrow lb-prev" id="lbPrev" aria-label="Previous image">‹</button>
+    <img id="lbImg" src="" alt="Gallery image" />
+    <button class="lb-arrow lb-next" id="lbNext" aria-label="Next image">›</button>
+    <p class="lb-counter" id="lbCounter"></p>
+  </div>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <!-- Toasts -->
+  <div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
